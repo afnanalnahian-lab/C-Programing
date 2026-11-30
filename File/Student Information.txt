@@ -1,0 +1,3 @@
+Student Name : Afnan
+Student Age : 21
+Student CGPA : 3.29

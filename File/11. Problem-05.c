@@ -1,0 +1,1 @@
+// Write a program to read string from afile and output to the user.
