@@ -1,4 +1,4 @@
-//Structure Packing
+// Structure Packing
 
 #include <stdio.h>
 
