@@ -1,12 +1,12 @@
-//Scope of Variables
+// Scope of Variables
 
 #include<stdio.h>
 
-int globalVar = 15; //Global Variable - can be used it in any function.
+int globalVar = 15; //Global Variable - can be used in any function.
 
 void sum(){
     int a = 10;
-    //printf("b = %d",b); Error, b is not declared in this sum function.
+    //printf("b = %d",b); Error: b is not declared in this sum function.
     printf("a = %d",a); //Output 10 // Print only this function not main function
 }
 
