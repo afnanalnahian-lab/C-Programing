@@ -1,4 +1,4 @@
-//Return Structure Variable From Function
+// Return Structure Variable From Function
 
 #include <stdio.h>
 
