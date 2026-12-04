@@ -1,4 +1,4 @@
-//Secondary Diagonal - 2D Array
+// Secondary Diagonal - 2D Array
 
 #include<stdio.h>
 int main()
