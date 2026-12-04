@@ -1,4 +1,4 @@
-//Pointer - Call by the Value/Reference in C
+// Pointer - Call by Value/Reference in C
 
 #include<stdio.h>
 void modifyvalue(int *a, int *b){
