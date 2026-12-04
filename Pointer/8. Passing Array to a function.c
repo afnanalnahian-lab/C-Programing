@@ -1,9 +1,9 @@
-//Passing Array to a function in C
+// Passing an array to a function in C
 
 #include<stdio.h>
 
 //Function Decleartion
-void printArrayint(int arr[], int size); //arr[] or *arr same. they are both pointer.
+void printArrayint(int arr[], int size); //arr[] or *arr same. They are both pointers.
 void updateArrayint(int arr[], int size, int value);
 
 int main()
