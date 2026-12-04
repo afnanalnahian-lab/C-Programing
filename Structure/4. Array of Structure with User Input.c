@@ -1,10 +1,10 @@
-// Array of Structure with User Input in C
+// Array of Structures with User Input in C
 
 #include<stdio.h>
 #include<conio.h>
 #include<string.h>
 
-#define Total_Products 2 //Onek gulu product nite parbe. 5 dile 5 ta box hobe, array er modde 2 tar information dile baki box gulu khali thakbe.
+#define Total_Products 2 //Onek gulu product nite parbe. 5 dile 5 ta box hobe, array er moddhe 2 tar information dile baki box gulo khali thakbe.
 
 int main()
 {
