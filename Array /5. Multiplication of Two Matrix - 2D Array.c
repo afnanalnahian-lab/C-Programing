@@ -1,4 +1,4 @@
-// Multipication of Two Matrix - 2D Array
+//Multiplication of Two Matrices - 2D Array
 
 #include<stdio.h>
 int main()
