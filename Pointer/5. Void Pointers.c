@@ -9,7 +9,7 @@ int main()
     double y = 3.14;
     char c = 'a';
 
-    void *vPtr; //Void Pointer = Ekta pointer use kore differnt type er variable excess kora jay.
+    void *vPtr; //Void Pointer = Ekta pointer use kore different type er variable access kora jay.
 
     vPtr = &x;
     printf("X : %d\n", *(int*)vPtr); //(*int)= Type Casting.
