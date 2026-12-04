@@ -1,4 +1,4 @@
-// Array of Structure with User input in C - New Type
+// Array of Structures with User Input in C - New Type
 
 #include<stdio.h>
 #include<string.h>
