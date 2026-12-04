@@ -1,9 +1,9 @@
-//Passing String to a function in C
+// Passing a string to a function in C
 
 #include<stdio.h>
 #include<string.h>
 
-//Function Decleartion
+//Function Declaration
 void printstring(char str[]);
 void updatestring(char str1[], char str2[]);
 int main()
