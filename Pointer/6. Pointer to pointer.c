@@ -1,4 +1,4 @@
-//Pointer to pointer (Double Pointer)
+// Pointer to pointer (Double Pointer)
 
 #include<stdio.h>
 #include<conio.h>
@@ -14,7 +14,7 @@ int main()
     printf("p = %d and &p = %d *p = %p (Hexadecimal)\n\n",p,&p,*p);
     printf("q = %d and &q = %d **q = %p (Hexadecimal)\n\n",q,&q,**q);
 
-    //a veriable er mann change korte pari *p and **q duitar maddome.
+    //a variable er mann change korte pari *p and **q duitar maddome.
     **q=20;
     printf("\na = %d and &a = %d &a = %p (Hexadecimal)\n\n",a,&a,&a);
 
