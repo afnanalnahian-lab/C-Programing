@@ -1,4 +1,4 @@
-//Passing Structure Pointer members & Variable
+// Passing Structure Pointer members & Variable
 
 #include <stdio.h>
 
