@@ -1,8 +1,8 @@
-//Pointer in Structure.
+// Pointer in Structure.
 
 #include<stdio.h>
 
-struct Point{ //Global Pointer - It can be Used every Function
+struct Point{ //Global Pointer - It can be used in every Function
      int x;
      int y;
     };
