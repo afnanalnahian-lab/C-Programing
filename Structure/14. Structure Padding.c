@@ -1,4 +1,4 @@
-//Structure Padding
+// Structure Padding
 
 #include <stdio.h>
 
