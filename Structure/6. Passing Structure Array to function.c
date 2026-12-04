@@ -1,4 +1,4 @@
-//Passing Structure Array to function
+// Passing Structure Array to function
 
 #include <stdio.h>
 
