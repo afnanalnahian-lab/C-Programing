@@ -16,7 +16,7 @@ int main(){
     printf("\n");
     // Decrement Operator [i=3]
     printf("Value of --i: %d\n", --i); // 2, then decrement i to 1
-    printf("Value of i: %d\n", i); // 1
+    printf("Value of i: %d\n", i); // 2
     printf("Value of i--: %d\n", i--); // 1, then decrement i to 0
     printf("Value of i: %d\n", i); // 0 
 
