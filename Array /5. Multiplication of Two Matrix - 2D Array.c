@@ -1,4 +1,4 @@
-//Multiplication of Two Matrices - 2D Array
+ //Multiplication of Two Matrices - 2D Array
 
 #include<stdio.h>
 int main()
@@ -40,10 +40,10 @@ int main()
             printf("Marks[%d][%d] =",i,j);
             scanf("%d",&marksB[i][j]);}}
 
-    for(int i=0;i<3;i++){
-        for(int j=0;j<3;j++){
-                result[i][j]=0;
-        for(int k=0;k<r1;k++){
+    for(int i=0;i<r1;i++){
+        for(int j=0;j<c2;j++){
+                result[i][j]=0; // because we are adding values to result[i][j], we need to initialize it to 0
+        for(int k=0;k<c1;k++){
                 result[i][j]=result[i][j]+marksA[i][k]*marksB[k][j];}
             }}
 
